@@ -1,53 +1,27 @@
+
 package duconnect.model;
 
-public class FoodItem {
+public class FoodItem extends Item implements Rateable {
 
-    // Private fields
-    private String name;
-    private double price;
     private String category;
+    private double totalRating;
+    private int ratingCount;
 
-    // Constructor
     public FoodItem(String name, double price, String category) {
-        setName(name);
-        setPrice(price);
+        super(name, price);
         setCategory(category);
     }
 
-    // Getter for name
-    public String getName() {
-        return name;
+    // Constructor used when loading from a file
+    public FoodItem(int id, String name, double price, String category) {
+        super(id, name, price);
+        setCategory(category);
     }
 
-    // Setter for name
-    public void setName(String name) {
-        if (name == null || name.trim().isEmpty()) {
-            throw new IllegalArgumentException("Food name cannot be empty.");
-        }
-
-        this.name = name.trim();
-    }
-
-    // Getter for price
-    public double getPrice() {
-        return price;
-    }
-
-    // Setter for price
-    public void setPrice(double price) {
-        if (!Double.isFinite(price) || price <= 0) {
-            throw new IllegalArgumentException("Price must be greater than zero.");
-        }
-
-        this.price = price;
-    }
-
-    // Getter for category
     public String getCategory() {
         return category;
     }
 
-    // Setter for category
     public void setCategory(String category) {
         if (category == null || category.trim().isEmpty()) {
             throw new IllegalArgumentException("Category cannot be empty.");
@@ -56,37 +30,60 @@ public class FoodItem {
         this.category = category.trim();
     }
 
-    // Convert object into a text line
-    public String toFileLine() {
-        return name + "|" + price + "|" + category;
+    @Override
+    public String getDetails() {
+        return "Food: " + getName()
+                + ", Price: " + getPrice()
+                + ", Category: " + category;
     }
 
-    // Create object from a text line
-    public static FoodItem fromFileLine(String line) {
-        if (line == null) {
-            throw new IllegalArgumentException("Input line cannot be null.");
+    @Override
+    public void addRating(double rating) {
+        if (rating < 1 || rating > 5 || !Double.isFinite(rating)) {
+            throw new IllegalArgumentException("Rating must be between 1 and 5.");
         }
 
+        totalRating += rating;
+        ratingCount++;
+    }
+
+    @Override
+    public double getAverageRating() {
+        if (ratingCount == 0) {
+            return 0;
+        }
+
+        return totalRating / ratingCount;
+    }
+
+    @Override
+    public int getRatingCount() {
+        return ratingCount;
+    }
+
+    @Override
+    public String toFileLine() {
+        return getId() + "|" + getName() + "|"
+                + getPrice() + "|" + category;
+    }
+
+    public static FoodItem fromFileLine(String line) {
         String[] parts = line.split("\\|", -1);
 
-        if (parts.length != 3) {
+        if (parts.length != 4) {
             throw new IllegalArgumentException("Invalid food item data.");
         }
 
-        String name = parts[0].trim();
-        double price = Double.parseDouble(parts[1].trim());
-        String category = parts[2].trim();
+        int id = Integer.parseInt(parts[0]);
+        String name = parts[1];
+        double price = Double.parseDouble(parts[2]);
+        String category = parts[3];
 
-        return new FoodItem(name, price, category);
+        return new FoodItem(id, name, price, category);
     }
 
-    // Display food item
     @Override
     public String toString() {
-        return "FoodItem{" +
-                "name='" + name + '\'' +
-                ", price=" + price +
-                ", category='" + category + '\'' +
-                '}';
+        return getDetails();
     }
 }

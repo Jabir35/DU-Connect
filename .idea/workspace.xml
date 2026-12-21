@@ -5,9 +5,12 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="c9b97617-7a0a-40f6-b309-795e05e08833" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/src/TextUtilTest.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/duconnect/util/TextUtil.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/ItemTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/duconnect/model/Item.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/duconnect/model/ProductItem.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/DU-Connect/duconnect/model/FoodItem.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/DU-Connect/duconnect/model/FoodItem.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/duconnect/model/FoodItem.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/duconnect/model/FoodItem.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -27,23 +30,23 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.5252821725130108" />
-      <entry key="MS500" value="3.10342038335943" />
-      <entry key="S2" value="5.1597318032293735" />
-      <entry key="S5" value="6.140748267728061" />
-      <entry key="S10" value="7.1140256775594" />
-      <entry key="S30" value="11.47802768078841" />
-      <entry key="S60" value="14.947903538748221" />
-      <entry key="M2" value="18.123283470452716" />
-      <entry key="M5" value="22.58518519061161" />
-      <entry key="M10" value="27.804622297713294" />
-      <entry key="M15" value="31.486251520645393" />
-      <entry key="M30" value="37.34954832889747" />
-      <entry key="H1" value="41.56024030288647" />
-      <entry key="H2" value="44.10394032316952" />
-      <entry key="H4" value="45.504724382961726" />
-      <entry key="D1" value="46.743933763390935" />
-      <entry key="W1" value="46.963247317572176" />
+      <entry key="MS100" value="1.0002854399544139" />
+      <entry key="MS500" value="1.5523668780273006" />
+      <entry key="S2" value="6.837503405882803" />
+      <entry key="S5" value="14.9027687821436" />
+      <entry key="S10" value="22.424058586844527" />
+      <entry key="S30" value="32.18111543294162" />
+      <entry key="S60" value="35.755339944623664" />
+      <entry key="M2" value="37.78483162230621" />
+      <entry key="M5" value="39.090385328558334" />
+      <entry key="M10" value="39.56321879311824" />
+      <entry key="M15" value="39.969280648647874" />
+      <entry key="M30" value="43.45603802041645" />
+      <entry key="H1" value="53.250905413523576" />
+      <entry key="H2" value="65.72240657870623" />
+      <entry key="H4" value="75.85106861544472" />
+      <entry key="D1" value="87.30086670581937" />
+      <entry key="W1" value="89.605110051498" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -65,23 +68,23 @@
       <entry key="W1" value="0.0" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.4034857125896893" />
-      <entry key="MS500" value="3.01027063578464" />
-      <entry key="S2" value="5.123559198990053" />
-      <entry key="S5" value="6.124440730498981" />
-      <entry key="S10" value="7.104922957983021" />
-      <entry key="S30" value="11.473419542908749" />
-      <entry key="S60" value="14.944915073919182" />
-      <entry key="M2" value="18.12138262154632" />
-      <entry key="M5" value="22.58409512762392" />
-      <entry key="M10" value="27.803875304788598" />
-      <entry key="M15" value="31.485657288854515" />
-      <entry key="M30" value="37.34917197420359" />
-      <entry key="H1" value="41.560022620021506" />
-      <entry key="H2" value="44.103822363580996" />
-      <entry key="H4" value="45.50466286068833" />
-      <entry key="D1" value="46.74392313175063" />
-      <entry key="W1" value="46.96324578916932" />
+      <entry key="MS100" value="0.9077024568070972" />
+      <entry key="MS500" value="1.502971997400935" />
+      <entry key="S2" value="6.78187664313343" />
+      <entry key="S5" value="14.859416422551723" />
+      <entry key="S10" value="22.392631713490413" />
+      <entry key="S30" value="32.16627946209142" />
+      <entry key="S60" value="35.74710396155678" />
+      <entry key="M2" value="37.780479393020315" />
+      <entry key="M5" value="39.08858387737818" />
+      <entry key="M10" value="39.56230698985277" />
+      <entry key="M15" value="39.96866559251491" />
+      <entry key="M30" value="43.45569560937543" />
+      <entry key="H1" value="53.25068253362208" />
+      <entry key="H2" value="65.72226126962283" />
+      <entry key="H4" value="75.8509819860628" />
+      <entry key="D1" value="87.30084960681059" />
+      <entry key="W1" value="89.60510753186347" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -96,6 +99,7 @@
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "Application.FoodItemTest.executor": "Run",
+    "Application.ItemTest.executor": "Run",
     "Application.Main.executor": "Run",
     "Application.TextUtilTest.executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
@@ -120,9 +124,16 @@
     "project.structure.side.proportion": "0.0"
   }
 }]]></component>
-  <component name="RunManager" selected="Application.TextUtilTest">
+  <component name="RunManager" selected="Application.ItemTest">
     <configuration name="FoodItemTest" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="FoodItemTest" />
+      <module name="DU-Connect" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ItemTest" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="ItemTest" />
       <module name="DU-Connect" />
       <method v="2">
         <option name="Make" enabled="true" />
@@ -144,6 +155,7 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.ItemTest" />
         <item itemvalue="Application.TextUtilTest" />
         <item itemvalue="Application.FoodItemTest" />
         <item itemvalue="Application.Main" />

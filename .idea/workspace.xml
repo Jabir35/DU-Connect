@@ -5,12 +5,12 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="c9b97617-7a0a-40f6-b309-795e05e08833" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/src/ItemTest.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/duconnect/model/Item.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/duconnect/model/ProductItem.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/UserTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/duconnect/model/Admin.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/duconnect/model/Student.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/duconnect/model/User.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/duconnect/model/Vendor.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/DU-Connect/duconnect/model/FoodItem.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/DU-Connect/duconnect/model/FoodItem.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/duconnect/model/FoodItem.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/duconnect/model/FoodItem.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -102,6 +102,7 @@
     "Application.ItemTest.executor": "Run",
     "Application.Main.executor": "Run",
     "Application.TextUtilTest.executor": "Run",
+    "Application.UserTest.executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
@@ -124,7 +125,7 @@
     "project.structure.side.proportion": "0.0"
   }
 }]]></component>
-  <component name="RunManager" selected="Application.ItemTest">
+  <component name="RunManager" selected="Application.UserTest">
     <configuration name="FoodItemTest" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="FoodItemTest" />
       <module name="DU-Connect" />
@@ -153,11 +154,19 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <configuration name="UserTest" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="UserTest" />
+      <module name="DU-Connect" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.UserTest" />
+        <item itemvalue="Application.FoodItemTest" />
         <item itemvalue="Application.ItemTest" />
         <item itemvalue="Application.TextUtilTest" />
-        <item itemvalue="Application.FoodItemTest" />
         <item itemvalue="Application.Main" />
       </list>
     </recent_temporary>

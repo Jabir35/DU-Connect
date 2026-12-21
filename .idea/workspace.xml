@@ -5,8 +5,8 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="c9b97617-7a0a-40f6-b309-795e05e08833" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/src/FoodItemTest.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/duconnect/model/FoodItem.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/TextUtilTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/duconnect/util/TextUtil.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -97,6 +97,7 @@
   "keyToString": {
     "Application.FoodItemTest.executor": "Run",
     "Application.Main.executor": "Run",
+    "Application.TextUtilTest.executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
@@ -119,7 +120,7 @@
     "project.structure.side.proportion": "0.0"
   }
 }]]></component>
-  <component name="RunManager" selected="Application.FoodItemTest">
+  <component name="RunManager" selected="Application.TextUtilTest">
     <configuration name="FoodItemTest" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="FoodItemTest" />
       <module name="DU-Connect" />
@@ -134,8 +135,16 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <configuration name="TextUtilTest" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="TextUtilTest" />
+      <module name="DU-Connect" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.TextUtilTest" />
         <item itemvalue="Application.FoodItemTest" />
         <item itemvalue="Application.Main" />
       </list>

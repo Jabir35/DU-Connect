@@ -4,34 +4,52 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="c9b97617-7a0a-40f6-b309-795e05e08833" name="Changes" comment="" />
+    <list default="true" id="c9b97617-7a0a-40f6-b309-795e05e08833" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/kotlinc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/libraries/KotlinJavaRuntime.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/duconnect/exception/package-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/duconnect/model/package-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/duconnect/service/pakcage-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/duconnect/ui/package-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/duconnect/util/package-info.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/DU-Connect.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/DU-Connect.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+        <option value="Kotlin Class" />
+      </list>
+    </option>
   </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0000002004853286" />
-      <entry key="MS500" value="1.0457526779983009" />
-      <entry key="S2" value="1.4624918987621842" />
-      <entry key="S5" value="1.7345843166391544" />
-      <entry key="S10" value="1.8570789442281" />
-      <entry key="S30" value="1.949890640866135" />
-      <entry key="S60" value="1.9746233328143417" />
-      <entry key="M2" value="1.9872301316381817" />
-      <entry key="M5" value="1.9948723499221321" />
-      <entry key="M10" value="1.9974328799082834" />
-      <entry key="M15" value="1.9982878535348807" />
-      <entry key="M30" value="1.999143560022723" />
-      <entry key="H1" value="1.9995716882858994" />
-      <entry key="H2" value="1.999785821206672" />
-      <entry key="H4" value="1.9998929048686525" />
-      <entry key="D1" value="1.999982150014906" />
-      <entry key="W1" value="1.9999974499826219" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0000000000766194" />
+      <entry key="S5" value="1.0000898949894592" />
+      <entry key="S10" value="1.0094850901931331" />
+      <entry key="S30" value="1.227249088235359" />
+      <entry key="S60" value="1.585673285603359" />
+      <entry key="M2" value="2.131048225353841" />
+      <entry key="M5" value="4.762591721483912" />
+      <entry key="M10" value="9.317075660490692" />
+      <entry key="M15" value="12.300550061288412" />
+      <entry key="M30" value="16.635478506397803" />
+      <entry key="H1" value="19.50897512832064" />
+      <entry key="H2" value="21.168985067396523" />
+      <entry key="H4" value="22.06197145987671" />
+      <entry key="D1" value="22.840431315003837" />
+      <entry key="W1" value="22.977123979709884" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -53,23 +71,23 @@
       <entry key="W1" value="0.0" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9265881020410603" />
-      <entry key="MS500" value="1.0180359181752316" />
-      <entry key="S2" value="1.4229558756290603" />
-      <entry key="S5" value="1.709810717786472" />
-      <entry key="S10" value="1.842644302163943" />
-      <entry key="S30" value="1.9445584064697503" />
-      <entry key="S60" value="1.9718876059500023" />
-      <entry key="M2" value="1.9858445093705868" />
-      <entry key="M5" value="1.9943137925266272" />
-      <entry key="M10" value="1.9971528792336228" />
-      <entry key="M15" value="1.9981010256894416" />
-      <entry key="M30" value="1.999050065662973" />
-      <entry key="H1" value="1.9995249209831576" />
-      <entry key="H2" value="1.999762432522882" />
-      <entry key="H4" value="1.9998812092684397" />
-      <entry key="D1" value="1.9999802005734197" />
-      <entry key="W1" value="1.9999971714867002" />
+      <entry key="MS100" value="0.8585654364377537" />
+      <entry key="MS500" value="0.9699619103417348" />
+      <entry key="S2" value="0.992404374758481" />
+      <entry key="S5" value="0.9970428068346022" />
+      <entry key="S10" value="1.0078613071107536" />
+      <entry key="S30" value="1.2259911468126312" />
+      <entry key="S60" value="1.5845950110725606" />
+      <entry key="M2" value="2.1302931170776227" />
+      <entry key="M5" value="4.762099681224374" />
+      <entry key="M10" value="9.316673666020078" />
+      <entry key="M15" value="12.30020800711247" />
+      <entry key="M30" value="16.635249693612426" />
+      <entry key="H1" value="19.508840391200078" />
+      <entry key="H2" value="21.168911629742816" />
+      <entry key="H4" value="22.061933080310073" />
+      <entry key="D1" value="22.840424674500856" />
+      <entry key="W1" value="22.97712302491279" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo"><![CDATA[{
@@ -83,17 +101,21 @@
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "Application.Main.executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "git-widget-placeholder": "main",
     "ignore.virus.scanning.warn.message": "true",
     "kotlin-language-version-configured": "true",
     "last_opened_file_path": "C:/Users/jabir/DU-Connect",
     "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
     "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
     "onboarding.tips.debug.path": "C:/Users/jabir/DU-Connect/src/src/Main.java",

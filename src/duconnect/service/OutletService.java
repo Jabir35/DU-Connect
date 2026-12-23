@@ -2,12 +2,12 @@ package duconnect.service;
 
 import duconnect.exception.DuplicateOutletException;
 import duconnect.exception.UnauthorizedActionException;
-import duconnect.model.Admin;
-import duconnect.model.DailyMenuEntry;
-import duconnect.model.Item;
-import duconnect.model.Outlet;
-import duconnect.model.User;
-import duconnect.model.Vendor;
+import duconnect.model.user.Admin;
+import duconnect.model.menu.DailyMenuEntry;
+import duconnect.model.item.Item;
+import duconnect.model.outlet.Outlet;
+import duconnect.model.user.User;
+import duconnect.model.user.Vendor;
 
 import java.util.ArrayList;
 import java.util.HashMap;

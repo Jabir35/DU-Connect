@@ -1,13 +1,15 @@
 
 package duconnect.service;
 
-import duconnect.model.Item;
-import duconnect.model.Rateable;
-import duconnect.model.Review;
-import duconnect.model.Student;
+import duconnect.model.item.Item;
+import duconnect.model.item.Rateable;
+import duconnect.model.review.Review;
+import duconnect.model.user.Student;
 import duconnect.exception.InvalidRatingException;
 
 import java.util.ArrayList;
+import java.util.Collections;
+import java.util.List;
 
 public class RatingService {
 
@@ -76,5 +78,9 @@ public class RatingService {
 
     public int getReviewCount() {
         return reviews.size();
+    }
+
+    public List<Review> getReviews() {
+        return Collections.unmodifiableList(reviews);
     }
 }

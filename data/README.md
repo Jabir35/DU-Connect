@@ -10,16 +10,22 @@ prices for demonstration. The named halls are real University of Dhaka halls.
 The admin record uses the demo password hash `duconnect-demo-admin-hash`; it
 is a placeholder, not a production credential.
 
-`outlets.txt` records use these fields:
+`outlets.txt` records are produced and read by the outlet subtype's
+`toFileLine` / `fromFileLine` methods. Text fields are Base64 encoded so pipes
+in names and locations do not split a record. The first field is the subtype:
+`HALL`, `CART`, `CAFE`, or `SELLER`.
 
-- Hall canteen: `HALL_CANTEEN|id|name|location|opening|closing|hall name|floor`
-- Food cart: `FOOD_CART|id|name|location|opening|closing|area|cart number`
-- Campus cafe: `CAMPUS_CAFE|id|name|location|opening|closing|building|floor`
+`items.txt` records use `outlet id|item type|base64(item toFileLine)`.
+Item types are `FOOD` and `PRODUCT`; each item's existing file-line parser
+restores its ID and fields.
 
-`items.txt` records use:
+`daily.txt` records use:
 
-`item id|outlet id|item type|name|price|category`
+`outlet id|item id|date|base64(slot)|prepared quantity|remaining quantity`
 
-Outlet and item IDs are seed-data references. The current project does not yet
-have outlet or item file loading, so these files are data fixtures for that
-work.
+`reviews.txt` records use `student id|item id|rating`.
+
+Load data in this order: outlets, items attached to those outlets, daily menu
+entries attached to their outlet and item, then reviews resolved against users
+and items. Missing referenced records cause only the affected line to be
+skipped.

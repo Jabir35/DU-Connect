@@ -1,10 +1,10 @@
 package duconnect.service;
 
-import duconnect.model.DailyMenuEntry;
-import duconnect.model.HallCanteen;
-import duconnect.model.Item;
-import duconnect.model.Outlet;
-import duconnect.model.Rateable;
+import duconnect.model.menu.DailyMenuEntry;
+import duconnect.model.outlet.HallCanteen;
+import duconnect.model.item.Item;
+import duconnect.model.outlet.Outlet;
+import duconnect.model.item.Rateable;
 
 import java.time.LocalDate;
 import java.util.ArrayList;

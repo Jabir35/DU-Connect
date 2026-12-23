@@ -1,15 +1,15 @@
-1|1|FoodItem|Paratha and Egg|45.0|Breakfast
-2|1|FoodItem|Chicken Khichuri|120.0|Lunch
-3|1|FoodItem|Masoor Dal and Rice|70.0|Lunch
-4|1|FoodItem|Beef Tehari|140.0|Lunch
-5|1|FoodItem|Milk Tea|20.0|Drink
-6|2|FoodItem|Vegetable Khichuri|90.0|Lunch
-7|2|FoodItem|Chicken Curry and Rice|130.0|Lunch
-8|2|FoodItem|Singara|15.0|Snack
-9|2|FoodItem|Lemon Tea|20.0|Drink
-10|3|FoodItem|Egg Curry and Rice|85.0|Lunch
-11|3|FoodItem|Fish Curry and Rice|125.0|Lunch
-12|3|FoodItem|Vegetable Roll|30.0|Snack
-13|4|FoodItem|Ginger Milk Tea|25.0|Drink
-14|5|FoodItem|Chicken Samosa|35.0|Snack
-15|6|FoodItem|Cold Coffee|110.0|Drink
+1|FOOD|MXxQYXJhdGhhIGFuZCBFZ2d8NDUuMHxCcmVha2Zhc3Q=
+1|FOOD|MnxDaGlja2VuIEtoaWNodXJpfDEyMC4wfEx1bmNo
+1|FOOD|M3xNYXNvb3IgRGFsIGFuZCBSaWNlfDcwLjB8THVuY2g=
+1|FOOD|NHxCZWVmIFRlaGFyaXwxNDAuMHxMdW5jaA==
+1|FOOD|NXxNaWxrIFRlYXwyMC4wfERyaW5r
+2|FOOD|NnxWZWdldGFibGUgS2hpY2h1cml8OTAuMHxMdW5jaA==
+2|FOOD|N3xDaGlja2VuIEN1cnJ5IGFuZCBSaWNlfDEzMC4wfEx1bmNo
+2|FOOD|OHxTaW5nYXJhfDE1LjB8U25hY2s=
+2|FOOD|OXxMZW1vbiBUZWF8MjAuMHxEcmluaw==
+3|FOOD|MTB8RWdnIEN1cnJ5IGFuZCBSaWNlfDg1LjB8THVuY2g=
+3|FOOD|MTF8RmlzaCBDdXJyeSBhbmQgUmljZXwxMjUuMHxMdW5jaA==
+3|FOOD|MTJ8VmVnZXRhYmxlIFJvbGx8MzAuMHxTbmFjaw==
+4|FOOD|MTN8R2luZ2VyIE1pbGsgVGVhfDI1LjB8RHJpbms=
+5|FOOD|MTR8Q2hpY2tlbiBTYW1vc2F8MzUuMHxTbmFjaw==
+6|FOOD|MTV8Q29sZCBDb2ZmZWV8MTEwLjB8RHJpbms=

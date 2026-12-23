@@ -3,7 +3,7 @@ package duconnect.service;
 
 import java.util.Collections;
 import java.util.List;
-import duconnect.model.User;
+import duconnect.model.user.User;
 import duconnect.exception.InvalidLoginException;
 
 import java.util.ArrayList;

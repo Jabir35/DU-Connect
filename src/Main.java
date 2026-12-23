@@ -1,5 +1,9 @@
 import duconnect.exception.*;
-import duconnect.model.*;
+import duconnect.model.user.*;
+import duconnect.model.outlet.*;
+import duconnect.model.item.*;
+import duconnect.model.menu.*;
+import duconnect.model.review.*;
 import duconnect.service.*;
 
 import java.io.IOException;

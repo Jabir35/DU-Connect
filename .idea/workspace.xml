@@ -5,19 +5,46 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="c9b97617-7a0a-40f6-b309-795e05e08833" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/src/duconnect/service/FileManager.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/duconnect/service/FileManagerTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/DU-Connect.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/DU-Connect.iml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/DU-Connect/duconnect/model/Admin.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/DU-Connect/duconnect/model/Admin.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/DU-Connect/duconnect/model/Student.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/DU-Connect/duconnect/model/Student.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/DU-Connect/duconnect/model/User.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/DU-Connect/duconnect/model/User.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/DU-Connect/duconnect/model/Vendor.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/DU-Connect/duconnect/model/Vendor.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/DU-Connect/duconnect/service/AuthService.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/DU-Connect/duconnect/service/AuthService.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/duconnect/model/Admin.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/duconnect/model/Admin.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/duconnect/model/Student.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/duconnect/model/Student.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/duconnect/model/User.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/duconnect/model/User.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/duconnect/model/Vendor.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/duconnect/model/Vendor.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/data/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/items.txt" beforeDir="false" afterPath="$PROJECT_DIR$/data/items.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/outlets.txt" beforeDir="false" afterPath="$PROJECT_DIR$/data/outlets.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/AuthTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/tests/AuthTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/DailyMenuEntryTest.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ExceptionTest.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/FoodItemTest.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ItemTest.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/OutletServiceTest.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/OutletTest.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/RatingServiceTest.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/SearchServiceTest.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/TextUtilTest.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/UserTest.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/duconnect/model/Admin.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/duconnect/model/CampusCafe.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/duconnect/model/DailyMenuEntry.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/duconnect/model/FoodCart.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/duconnect/model/FoodItem.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/duconnect/model/HallCanteen.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/duconnect/model/Item.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/duconnect/model/Outlet.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/duconnect/model/ProductItem.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/duconnect/model/Rateable.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/duconnect/model/Review.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/duconnect/model/Student.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/duconnect/model/StudentSeller.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/duconnect/model/User.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/duconnect/model/Vendor.java" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/src/duconnect/service/AuthService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/duconnect/service/AuthService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/duconnect/service/FileManager.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/duconnect/service/FileManager.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/duconnect/service/FileManagerTest.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/duconnect/service/OutletService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/duconnect/service/OutletService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/duconnect/service/RatingService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/duconnect/service/RatingService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/duconnect/service/SearchService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/duconnect/service/SearchService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/starting/Salam.java" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -38,22 +65,22 @@
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
       <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0" />
-      <entry key="S5" value="1.0" />
-      <entry key="S10" value="1.0" />
-      <entry key="S30" value="1.0000000000000018" />
-      <entry key="S60" value="1.0000001015405746" />
-      <entry key="M2" value="1.00078098491848" />
-      <entry key="M5" value="1.2081238257710385" />
-      <entry key="M10" value="4.108409854285994" />
-      <entry key="M15" value="11.133377610444063" />
-      <entry key="M30" value="38.75777303639443" />
-      <entry key="H1" value="78.94831323829796" />
-      <entry key="H2" value="123.7668097873387" />
-      <entry key="H4" value="171.96638744108427" />
-      <entry key="D1" value="256.9182032739576" />
-      <entry key="W1" value="279.83368922992906" />
+      <entry key="MS500" value="1.0000000000000004" />
+      <entry key="S2" value="1.0002793510799874" />
+      <entry key="S5" value="1.0713362831029256" />
+      <entry key="S10" value="1.4603852624443778" />
+      <entry key="S30" value="2.604381878906497" />
+      <entry key="S60" value="3.193580863311121" />
+      <entry key="M2" value="3.5654011926867493" />
+      <entry key="M5" value="3.9901250651979008" />
+      <entry key="M10" value="5.778223134125523" />
+      <entry key="M15" value="9.191849785972138" />
+      <entry key="M30" value="27.104204828623065" />
+      <entry key="H1" value="65.10066428544545" />
+      <entry key="H2" value="115.71594749455423" />
+      <entry key="H4" value="171.6788405804072" />
+      <entry key="D1" value="271.01010398933533" />
+      <entry key="W1" value="298.0670066016387" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -75,23 +102,23 @@
       <entry key="W1" value="0.0" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.001912930268724467" />
-      <entry key="MS500" value="0.28598274330095186" />
-      <entry key="S2" value="0.731282123357752" />
-      <entry key="S5" value="0.8823359667616997" />
-      <entry key="S10" value="0.9393274012620412" />
-      <entry key="S30" value="0.9793524116979159" />
-      <entry key="S60" value="0.9896224596276453" />
-      <entry key="M2" value="0.9955784918169756" />
-      <entry key="M5" value="1.2060261597748434" />
-      <entry key="M10" value="4.107289638790803" />
-      <entry key="M15" value="11.132524665631275" />
-      <entry key="M30" value="38.75713691797597" />
-      <entry key="H1" value="78.94783435528466" />
-      <entry key="H2" value="123.7664737241279" />
-      <entry key="H4" value="171.96616495712408" />
-      <entry key="D1" value="256.9181497236202" />
-      <entry key="W1" value="279.83368093621397" />
+      <entry key="MS100" value="0.26609254561333995" />
+      <entry key="MS500" value="0.7673730480004437" />
+      <entry key="S2" value="0.9361828212188334" />
+      <entry key="S5" value="1.0389208767187283" />
+      <entry key="S10" value="1.4245171060140032" />
+      <entry key="S30" value="2.5715035161309046" />
+      <entry key="S60" value="3.171536145671111" />
+      <entry key="M2" value="3.5525864952139936" />
+      <entry key="M5" value="3.9844912318030126" />
+      <entry key="M10" value="5.775217593815116" />
+      <entry key="M15" value="9.189710578177444" />
+      <entry key="M30" value="27.102911163397057" />
+      <entry key="H1" value="65.09982823623454" />
+      <entry key="H2" value="115.715409960753" />
+      <entry key="H4" value="171.6785062122842" />
+      <entry key="D1" value="271.01002872871845" />
+      <entry key="W1" value="298.0669950846846" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -103,76 +130,63 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Application.AuthTest.executor": "Run",
-    "Application.DailyMenuEntryTest.executor": "Run",
-    "Application.ExceptionTest.executor": "Run",
-    "Application.FileManagerTest.executor": "Run",
-    "Application.FoodItemTest.executor": "Run",
-    "Application.ItemTest.executor": "Run",
-    "Application.Main.executor": "Run",
-    "Application.OutletTest.executor": "Run",
-    "Application.RatingServiceTest.executor": "Run",
-    "Application.TextUtilTest.executor": "Run",
-    "Application.UserTest.executor": "Run",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "git-widget-placeholder": "main",
-    "ignore.virus.scanning.warn.message": "true",
-    "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "C:/Users/jabir/DU-Connect",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.jshint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.jshint": "",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "onboarding.tips.debug.path": "C:/Users/jabir/DU-Connect/src/src/Main.java",
-    "project.structure.last.edited": "Modules",
-    "project.structure.proportion": "0.15",
-    "project.structure.side.proportion": "0.0"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.AuthTest.executor&quot;: &quot;Run&quot;,
+    &quot;Application.DailyMenuEntryTest.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ExceptionTest.executor&quot;: &quot;Run&quot;,
+    &quot;Application.FileManagerTest.executor&quot;: &quot;Run&quot;,
+    &quot;Application.FoodItemTest.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ItemTest.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Main.executor&quot;: &quot;Run&quot;,
+    &quot;Application.OutletTest.executor&quot;: &quot;Run&quot;,
+    &quot;Application.RatingServiceTest.executor&quot;: &quot;Run&quot;,
+    &quot;Application.TextUtilTest.executor&quot;: &quot;Run&quot;,
+    &quot;Application.UserTest.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/jabir/DU-Connect&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;onboarding.tips.debug.path&quot;: &quot;C:/Users/jabir/DU-Connect/src/src/Main.java&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Modules&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.0&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
       <recent name="C:\Users\jabir\DU-Connect\src\duconnect\model" />
     </key>
   </component>
-  <component name="RunManager" selected="Application.FileManagerTest">
-    <configuration name="AuthTest" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="AuthTest" />
+  <component name="RunManager" selected="Application.UserTest">
+    <configuration name="OutletTest" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="OutletTest" />
       <module name="DU-Connect" />
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="DailyMenuEntryTest" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="DailyMenuEntryTest" />
-      <module name="DU-Connect" />
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="FileManagerTest" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="duconnect.service.FileManagerTest" />
-      <module name="DU-Connect" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="duconnect.service.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
     </configuration>
     <configuration name="RatingServiceTest" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="RatingServiceTest" />
+      <module name="DU-Connect" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="SearchServiceTest" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="SearchServiceTest" />
       <module name="DU-Connect" />
       <method v="2">
         <option name="Make" enabled="true" />
@@ -185,13 +199,20 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <configuration name="UserTest" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="UserTest" />
+      <module name="DU-Connect" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <recent_temporary>
       <list>
-        <item itemvalue="Application.FileManagerTest" />
-        <item itemvalue="Application.RatingServiceTest" />
-        <item itemvalue="Application.DailyMenuEntryTest" />
+        <item itemvalue="Application.UserTest" />
         <item itemvalue="Application.TextUtilTest" />
-        <item itemvalue="Application.AuthTest" />
+        <item itemvalue="Application.SearchServiceTest" />
+        <item itemvalue="Application.RatingServiceTest" />
+        <item itemvalue="Application.OutletTest" />
       </list>
     </recent_temporary>
   </component>

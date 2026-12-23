@@ -96,6 +96,30 @@ public class OutletService {
         return List.copyOf(new ArrayList<>(outlets.values()));
     }
 
+    /** Return outlets an active actor is allowed to manage. */
+    public List<Outlet> getManagedOutlets(User actor)
+            throws UnauthorizedActionException {
+        requireActiveActor(actor);
+
+        if (actor instanceof Admin) {
+            return getOutlets();
+        }
+        if (actor instanceof Vendor vendor) {
+            List<Outlet> managed = new ArrayList<>();
+            for (Outlet outlet : outlets.values()) {
+                Integer ownerId = vendorOwnerIds.get(outlet.getId());
+                if (ownerId != null && ownerId == vendor.getId()) {
+                    managed.add(outlet);
+                }
+            }
+            return List.copyOf(managed);
+        }
+
+        throw new UnauthorizedActionException(
+                "Only vendors and admins can manage outlets."
+        );
+    }
+
     private void requireOutletAccess(User actor, Outlet outlet)
             throws UnauthorizedActionException {
         requireActiveActor(actor);

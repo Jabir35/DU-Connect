@@ -4,7 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="c9b97617-7a0a-40f6-b309-795e05e08833" name="Changes" comment="" />
+    <list default="true" id="c9b97617-7a0a-40f6-b309-795e05e08833" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/src/duconnect/model/Review.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -23,23 +26,23 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.8522291647284317" />
-      <entry key="MS500" value="3.4934332348951136" />
-      <entry key="S2" value="4.510813907822612" />
-      <entry key="S5" value="4.79274655027514" />
-      <entry key="S10" value="4.894325658453386" />
-      <entry key="S30" value="4.9643112260709135" />
-      <entry key="S60" value="4.991589560491864" />
-      <entry key="M2" value="5.714932644325485" />
-      <entry key="M5" value="15.918448248661287" />
-      <entry key="M10" value="32.52129505444596" />
-      <entry key="M15" value="42.53997560907301" />
-      <entry key="M30" value="56.66345178630856" />
-      <entry key="H1" value="69.49487518080404" />
-      <entry key="H2" value="90.43559678636109" />
-      <entry key="H4" value="121.5130394322611" />
-      <entry key="D1" value="182.37014421936178" />
-      <entry key="W1" value="198.98307251674927" />
+      <entry key="MS100" value="1.7692333244344152" />
+      <entry key="MS500" value="3.2567513824221574" />
+      <entry key="S2" value="5.658541037293518" />
+      <entry key="S5" value="9.508101423591674" />
+      <entry key="S10" value="16.485788700806538" />
+      <entry key="S30" value="32.60584877295481" />
+      <entry key="S60" value="44.628241092091585" />
+      <entry key="M2" value="56.14257262010162" />
+      <entry key="M5" value="70.66158158274153" />
+      <entry key="M10" value="87.76837804784634" />
+      <entry key="M15" value="99.92806099912079" />
+      <entry key="M30" value="119.44930411027056" />
+      <entry key="H1" value="136.84772777921674" />
+      <entry key="H2" value="160.46790557039833" />
+      <entry key="H4" value="193.20705125547354" />
+      <entry key="D1" value="256.5521451952088" />
+      <entry key="W1" value="273.85579611885163" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -61,23 +64,23 @@
       <entry key="W1" value="0.0" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.513900560105542" />
-      <entry key="MS500" value="3.2508819104939035" />
-      <entry key="S2" value="4.427666870507445" />
-      <entry key="S5" value="4.7571457080221125" />
-      <entry key="S10" value="4.87610943029722" />
-      <entry key="S30" value="4.958144235881879" />
-      <entry key="S60" value="4.988491718133481" />
-      <entry key="M2" value="5.713292309928484" />
-      <entry key="M5" value="15.917281258972865" />
-      <entry key="M10" value="32.52029342173276" />
-      <entry key="M15" value="42.53913870610268" />
-      <entry key="M30" value="56.66290820533444" />
-      <entry key="H1" value="69.49453697703225" />
-      <entry key="H2" value="90.43537413969055" />
-      <entry key="H4" value="121.51289013298008" />
-      <entry key="D1" value="182.37010706329647" />
-      <entry key="W1" value="198.9830667291401" />
+      <entry key="MS100" value="1.6797536614326518" />
+      <entry key="MS500" value="3.2207022128595266" />
+      <entry key="S2" value="5.633931644241389" />
+      <entry key="S5" value="9.49107569698182" />
+      <entry key="S10" value="16.472022877823292" />
+      <entry key="S30" value="32.59668593986116" />
+      <entry key="S60" value="44.62149715975687" />
+      <entry key="M2" value="56.1380113188839" />
+      <entry key="M5" value="70.65902672185082" />
+      <entry key="M10" value="87.76664145844475" />
+      <entry key="M15" value="99.92668743088716" />
+      <entry key="M30" value="119.44844082752782" />
+      <entry key="H1" value="136.8472092988002" />
+      <entry key="H2" value="160.46758666384932" />
+      <entry key="H4" value="193.20685184399622" />
+      <entry key="D1" value="256.552099186555" />
+      <entry key="W1" value="273.85578904671513" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -89,45 +92,45 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Application.AuthTest.executor": "Run",
-    "Application.DailyMenuEntryTest.executor": "Run",
-    "Application.ExceptionTest.executor": "Run",
-    "Application.FoodItemTest.executor": "Run",
-    "Application.ItemTest.executor": "Run",
-    "Application.Main.executor": "Run",
-    "Application.OutletTest.executor": "Run",
-    "Application.TextUtilTest.executor": "Run",
-    "Application.UserTest.executor": "Run",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "git-widget-placeholder": "main",
-    "ignore.virus.scanning.warn.message": "true",
-    "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "C:/Users/jabir/DU-Connect",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.jshint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.jshint": "",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "onboarding.tips.debug.path": "C:/Users/jabir/DU-Connect/src/src/Main.java",
-    "project.structure.last.edited": "Modules",
-    "project.structure.proportion": "0.15",
-    "project.structure.side.proportion": "0.0"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.AuthTest.executor&quot;: &quot;Run&quot;,
+    &quot;Application.DailyMenuEntryTest.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ExceptionTest.executor&quot;: &quot;Run&quot;,
+    &quot;Application.FoodItemTest.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ItemTest.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Main.executor&quot;: &quot;Run&quot;,
+    &quot;Application.OutletTest.executor&quot;: &quot;Run&quot;,
+    &quot;Application.TextUtilTest.executor&quot;: &quot;Run&quot;,
+    &quot;Application.UserTest.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/jabir/DU-Connect&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;onboarding.tips.debug.path&quot;: &quot;C:/Users/jabir/DU-Connect/src/src/Main.java&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Modules&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.0&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
       <recent name="C:\Users\jabir\DU-Connect\src\duconnect\model" />
     </key>
   </component>
-  <component name="RunManager" selected="Application.DailyMenuEntryTest">
+  <component name="RunManager" selected="Application.RatingServiceTest">
     <configuration name="AuthTest" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="AuthTest" />
       <module name="DU-Connect" />
@@ -149,8 +152,8 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="OutletTest" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="OutletTest" />
+    <configuration name="RatingServiceTest" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="RatingServiceTest" />
       <module name="DU-Connect" />
       <method v="2">
         <option name="Make" enabled="true" />
@@ -165,11 +168,11 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.RatingServiceTest" />
         <item itemvalue="Application.DailyMenuEntryTest" />
         <item itemvalue="Application.TextUtilTest" />
         <item itemvalue="Application.AuthTest" />
         <item itemvalue="Application.ExceptionTest" />
-        <item itemvalue="Application.OutletTest" />
       </list>
     </recent_temporary>
   </component>

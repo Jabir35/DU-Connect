@@ -1,7 +1,9 @@
-
 package duconnect.model;
 
 import java.time.LocalTime;
+import java.util.ArrayList;
+import java.util.Collections;
+import java.util.List;
 
 public abstract class Outlet {
 
@@ -14,6 +16,10 @@ public abstract class Outlet {
     private LocalTime closingTime;
     private boolean active;
 
+    // Items and daily menu entries owned by this outlet
+    private final ArrayList<Item> items;
+    private final ArrayList<DailyMenuEntry> entries;
+
     public Outlet(String name, String location,
                   LocalTime openingTime, LocalTime closingTime) {
 
@@ -23,6 +29,9 @@ public abstract class Outlet {
 
         this.id = idCounter++;
         this.active = true;
+
+        this.items = new ArrayList<>();
+        this.entries = new ArrayList<>();
     }
 
     public int getId() {
@@ -84,6 +93,43 @@ public abstract class Outlet {
 
     public void setActive(boolean active) {
         this.active = active;
+    }
+
+    // Add an item to this outlet
+    public void addItem(Item item) {
+        if (item == null) {
+            throw new IllegalArgumentException("Item cannot be null.");
+        }
+
+        if (!items.contains(item)) {
+            items.add(item);
+        }
+    }
+
+    // Add a daily menu entry belonging to this outlet
+    public void addDailyMenuEntry(DailyMenuEntry entry) {
+        if (entry == null) {
+            throw new IllegalArgumentException(
+                    "Daily menu entry cannot be null."
+            );
+        }
+
+        if (!items.contains(entry.getItem())) {
+            throw new IllegalArgumentException(
+                    "The entry's item must belong to this outlet."
+            );
+        }
+
+        entries.add(entry);
+    }
+
+    // Return read-only views of the collections
+    public List<Item> getItems() {
+        return Collections.unmodifiableList(items);
+    }
+
+    public List<DailyMenuEntry> getDailyMenuEntries() {
+        return Collections.unmodifiableList(entries);
     }
 
     // Common opening-hours calculation for all outlet types

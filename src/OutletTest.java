@@ -1,6 +1,7 @@
 
 import duconnect.model.*;
 
+import java.time.LocalDate;
 import java.time.LocalTime;
 
 public class OutletTest {
@@ -42,6 +43,40 @@ public class OutletTest {
                 "Rahim",
                 "CSE"
         );
+
+        FoodItem lunchItem = new FoodItem("Chicken Biryani", 150, "Rice");
+        hallCanteen.addItem(lunchItem);
+        hallCanteen.addItem(lunchItem);
+
+        DailyMenuEntry lunchEntry = new DailyMenuEntry(
+                lunchItem, LocalDate.now(), "Lunch", 20
+        );
+        hallCanteen.addDailyMenuEntry(lunchEntry);
+
+        if (hallCanteen.getItems().size() != 1
+                || hallCanteen.getDailyMenuEntries().size() != 1
+                || hallCanteen.getDailyMenuEntries().get(0) != lunchEntry) {
+            throw new AssertionError("Outlet item and menu entries are incorrect.");
+        }
+
+        try {
+            hallCanteen.getItems().clear();
+            throw new AssertionError("Outlet items should be read-only.");
+        } catch (UnsupportedOperationException expected) {
+            // The returned item list cannot be modified by callers.
+        }
+
+        try {
+            hallCanteen.addDailyMenuEntry(new DailyMenuEntry(
+                    new FoodItem("Tea", 20, "Drink"),
+                    LocalDate.now(),
+                    "Lunch",
+                    10
+            ));
+            throw new AssertionError("An outlet must own a menu entry's item.");
+        } catch (IllegalArgumentException expected) {
+            // Entries cannot refer to items owned by another outlet.
+        }
 
         // Test IDs
         System.out.println("Hall Canteen ID: " + hallCanteen.getId());

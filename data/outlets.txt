@@ -1,0 +1,6 @@
+HALL_CANTEEN|1|Salimullah Muslim Hall Canteen|Salimullah Muslim Hall|08:00|20:00|Salimullah Muslim Hall|Ground Floor
+HALL_CANTEEN|2|Jagannath Hall Canteen|Jagannath Hall|08:00|20:00|Jagannath Hall|Ground Floor
+HALL_CANTEEN|3|Shahidullah Hall Canteen|Dr. Muhammad Shahidullah Hall|08:00|20:00|Dr. Muhammad Shahidullah Hall|Ground Floor
+FOOD_CART|4|TSC Tea Cart|TSC North Gate|09:00|22:00|TSC|C-01
+FOOD_CART|5|Madhur Canteen Snack Cart|Madhur Canteen Courtyard|10:00|21:00|Madhur Canteen|C-02
+CAMPUS_CAFE|6|Campus Corner Cafe|Curzon Hall Area|09:00|19:00|Curzon Hall|Ground Floor

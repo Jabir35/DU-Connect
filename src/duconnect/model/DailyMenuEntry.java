@@ -62,6 +62,17 @@ public class DailyMenuEntry {
         left = 0;
     }
 
+    /** Set the remaining quantity without exceeding the prepared amount. */
+    public void updateStock(int remainingQuantity) {
+        if (remainingQuantity < 0 || remainingQuantity > prepared) {
+            throw new IllegalArgumentException(
+                    "Remaining quantity must be between zero and prepared quantity."
+            );
+        }
+
+        left = remainingQuantity;
+    }
+
     public Item getItem() {
         return item;
     }

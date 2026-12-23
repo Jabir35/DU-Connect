@@ -1,6 +1,8 @@
 
 package duconnect.service;
 
+import java.util.Collections;
+import java.util.List;
 import duconnect.model.User;
 import duconnect.exception.InvalidLoginException;
 
@@ -32,6 +34,10 @@ public class AuthService {
         }
 
         users.add(user);
+    }
+
+    public List<User> getUsers() {
+        return Collections.unmodifiableList(users);
     }
 
     // Authenticate an existing user

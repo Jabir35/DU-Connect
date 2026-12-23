@@ -11,21 +11,37 @@ public abstract class User {
     private String passwordHash;
     private boolean active;
 
-    // Constructor with default active status
+    // Normal constructor with default active status
     protected User(String name, String email, String passwordHash) {
         this(name, email, passwordHash, true);
     }
 
-    // Main constructor
+    // Normal constructor
     protected User(String name, String email,
                    String passwordHash, boolean active) {
+
+        this(idCounter, name, email, passwordHash, active);
+        idCounter++;
+    }
+
+    // Constructor used when restoring a saved user
+    protected User(int id, String name, String email,
+                   String passwordHash, boolean active) {
+
+        if (id <= 0) {
+            throw new IllegalArgumentException("Invalid user ID.");
+        }
 
         setName(name);
         setEmail(email);
         setPasswordHash(passwordHash);
 
-        this.id = idCounter++;
+        this.id = id;
         this.active = active;
+
+        if (idCounter <= id) {
+            idCounter = id + 1;
+        }
     }
 
     public int getId() {
@@ -52,7 +68,6 @@ public abstract class User {
         if (name == null || name.trim().isEmpty()) {
             throw new IllegalArgumentException("Name cannot be empty.");
         }
-
         this.name = name.trim();
     }
 
@@ -60,7 +75,6 @@ public abstract class User {
         if (email == null || !email.trim().contains("@")) {
             throw new IllegalArgumentException("Invalid email address.");
         }
-
         this.email = email.trim().toLowerCase();
     }
 
@@ -68,7 +82,6 @@ public abstract class User {
         if (passwordHash == null || passwordHash.trim().isEmpty()) {
             throw new IllegalArgumentException("Password hash cannot be empty.");
         }
-
         this.passwordHash = passwordHash;
     }
 

@@ -22,6 +22,15 @@ public class Vendor extends User {
         setShopName(shopName);
         setContactNumber(contactNumber);
     }
+    public Vendor(int id, String name, String email,
+                  String passwordHash, boolean active,
+                  String shopName, String contactNumber) {
+
+        super(id, name, email, passwordHash, active);
+
+        setShopName(shopName);
+        setContactNumber(contactNumber);
+    }
 
     public String getShopName() {
         return shopName;

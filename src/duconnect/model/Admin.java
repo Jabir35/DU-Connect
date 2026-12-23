@@ -19,6 +19,15 @@ public class Admin extends User {
         setDesignation(designation);
     }
 
+    public Admin(int id, String name, String email,
+                 String passwordHash, boolean active,
+                 String designation) {
+
+        super(id, name, email, passwordHash, active);
+
+        setDesignation(designation);
+    }
+
     public String getDesignation() {
         return designation;
     }

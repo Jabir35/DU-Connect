@@ -21,7 +21,15 @@ public class Student extends User {
         setDepartment(department);
         setHallName(hallName);
     }
+    public Student(int id, String name, String email,
+                   String passwordHash, boolean active,
+                   String department, String hallName) {
 
+        super(id, name, email, passwordHash, active);
+
+        setDepartment(department);
+        setHallName(hallName);
+    }
     public String getDepartment() {
         return department;
     }

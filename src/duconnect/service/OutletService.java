@@ -84,6 +84,9 @@ public class OutletService {
         requireOutletAccess(actor, outlet);
         requireMenuEntry(outlet, entry);
         entry.updateStock(remainingQuantity);
+        if (remainingQuantity == 0) {
+            markSoldOut(actor, outlet, entry);
+        }
     }
 
     public void markSoldOut(User actor, Outlet outlet, DailyMenuEntry entry)

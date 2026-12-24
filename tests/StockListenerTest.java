@@ -50,6 +50,13 @@ public class StockListenerTest  {
         service.markSoldOut(admin,cart,entry);
         check(listener.messages.size()==2,"Listener hears the item has been sold out");
 
+        service.updateStock(admin, cart, entry, 5);
+        check(listener.messages.size() == 2, "No message while stock is left");
+        service.updateStock(admin,cart,entry,0);
+        check(listener.messages.size()==3,"got message by emptying stock with updateStock");
+
+
+
 
     }
 

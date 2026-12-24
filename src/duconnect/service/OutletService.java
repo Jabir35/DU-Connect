@@ -19,6 +19,7 @@ public class OutletService {
 
     private final Map<Integer, Outlet> outlets = new HashMap<>();
     private final Map<Integer, Integer> vendorOwnerIds = new HashMap<>();
+    private final List<StockListener> listeners =new ArrayList<>();
 
     /** Register an outlet; vendor-created outlets belong to that vendor. */
     public void addOutlet(User actor, Outlet outlet)
@@ -73,6 +74,7 @@ public class OutletService {
         }
 
         outlet.addDailyMenuEntry(entry);
+        notifyListeners(entry.getItem().getName()+" is now available at "+outlet.getName());
     }
 
     /** Set remaining stock for an entry to a quantity from zero to prepared. */
@@ -89,6 +91,7 @@ public class OutletService {
         requireOutletAccess(actor, outlet);
         requireMenuEntry(outlet, entry);
         entry.markSoldOut();
+        notifyListeners(entry.getItem().getName()+" is sold out at "+outlet.getName());
     }
 
     /** Return all currently registered outlets as an immutable snapshot. */
@@ -118,6 +121,17 @@ public class OutletService {
         throw new UnauthorizedActionException(
                 "Only vendors and admins can manage outlets."
         );
+    }
+    public void addListener(StockListener listener){
+        if(listener==null){
+            throw  new IllegalArgumentException("listener cannot be null");
+        }
+        listeners.add(listener);
+    }
+    private void notifyListeners(String message){
+        for(StockListener listener: listeners){
+            listener.onStockUpdate(message);
+        }
     }
 
     private void requireOutletAccess(User actor, Outlet outlet)
